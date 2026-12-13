@@ -1,0 +1,33 @@
+LTspice 24.1.5 for Windows
+Circuit: 01_transient.net
+Start Time: Mon Nov 30 23:08:03 2026
+    --- Expanded Netlist ---
+.options plotwinsize=0
+
+VCC VCC 0 DC=5
+R4 VCC VB R=33000
+R3 VB 0 R=17000
+R2 VCC VC R=2500
+Q1 VC VB VE 0 LABNPN 
+VIN VIN 0 SINE=(0,0.01,1000)
+C1 VIN VB CAPACITANCE=9.999999999999999e-06
+R1 VE 0 R=1000
+C2 VC VOUT CAPACITANCE=9.999999999999999e-06
+Rbleed VOUT 0 R=1000000000
+.model LABNPN NPN(IS=1e-15 BF=100 BR=1 VAF=100 VAR=20 RB=10 RC=1 RE=0.1 CJE=2e-11 VJE=0.75 MJE=0.33 CJC=4e-12 VJC=0.75 MJC=0.33 TF=3.5e-10 TR=5.0000000000000004e-08)
+
+.end
+
+Options: plotwinsize=0
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.214 seconds.
+
+Files loaded:
+01_transient.net
+standard.bjt
+

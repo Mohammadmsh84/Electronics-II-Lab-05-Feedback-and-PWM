@@ -1,0 +1,16 @@
+02 | RV sweep | 0, 500, 1000 ohm
+VCC VCC 0 12
+VEE VEE 0 -12
+XU1 VTH VCAP VCC VEE VOUT ADTL082
+R3 VCAP VR 1k
+RV1 VR VOUT {RV+1u}
+C1 VCAP 0 10n
+R2 0 VTH 100k
+R1 VTH VOUT 100k
+.include ADTL082.cir
+.step param RV list 0 500 1k
+.ic V(VCAP)=10m
+.tran 0 0.55 0.5 200n
+.options plotwinsize=0
+.save V(VOUT) V(VCAP) V(VTH)
+.end

@@ -1,0 +1,2 @@
+* Explicit educational NPN; not a manufacturer part.
+.model LABNPN NPN(IS=1e-15 BF=100 BR=1 VAF=100 VAR=20 RB=10 RC=1 RE=0.1 CJE=20p VJE=0.75 MJE=0.33 CJC=4p VJC=0.75 MJC=0.33 TF=0.35n TR=50n)

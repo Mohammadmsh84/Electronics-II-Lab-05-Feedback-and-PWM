@@ -1,0 +1,314 @@
+{
+  "LTspice/01_Emitter_Feedback/01_Emitter_Feedback.asc": {
+    "size": 1329,
+    "sha256": "18311989ec0fd6d7575cb3a3e4847c17a57d07970676a9ae89ccd7c6eca2b855"
+  },
+  "LTspice/01_Emitter_Feedback/01_bias.cir": {
+    "size": 231,
+    "sha256": "3b0ac3fc5c3819a7295ada9166f3e3599d4476452c14a5c916101670e0d871ea"
+  },
+  "LTspice/01_Emitter_Feedback/01_temperature.cir": {
+    "size": 260,
+    "sha256": "3b17c0906a3b4ed250d70d80831b8a264f21dac043cd9e692589de56abec2523"
+  },
+  "LTspice/01_Emitter_Feedback/01_transient.cir": {
+    "size": 301,
+    "sha256": "df5e8543c8252cffa7730ffb39622ef7c175078d841f3373dd20cbc58dc2df1c"
+  },
+  "LTspice/01_Emitter_Feedback/LABNPN.lib": {
+    "size": 193,
+    "sha256": "348c33f77db71fba02c85da729b2d78bd3ba140520ace29270863b3ef7066109"
+  },
+  "LTspice/01_Emitter_Feedback/LabC.asy": {
+    "size": 289,
+    "sha256": "524f1e464f8d1cd820995e39effcbfa8c7a8b003338f89bed5636fcde5452bc1"
+  },
+  "LTspice/01_Emitter_Feedback/LabCH.asy": {
+    "size": 294,
+    "sha256": "3e2da2111a90a8ab85f1f4d349232861542a808f5a3413931a627f7192ad58f1"
+  },
+  "LTspice/01_Emitter_Feedback/LabNPN.asy": {
+    "size": 475,
+    "sha256": "0c0f788ea8d02ee04fe405b290d600feba4b68e0660924108a75bff6faaa90dc"
+  },
+  "LTspice/01_Emitter_Feedback/LabOP.asy": {
+    "size": 612,
+    "sha256": "c7cc60467614ff3f8489143f7814d6dfb9bf555e64c369c3b4aa5f668bdeba36"
+  },
+  "LTspice/01_Emitter_Feedback/LabR.asy": {
+    "size": 387,
+    "sha256": "feec0fd613c6fc2e61dd491ea89f75fde3a0c2bffe943a36ba55cef738b40934"
+  },
+  "LTspice/01_Emitter_Feedback/LabRH.asy": {
+    "size": 393,
+    "sha256": "c4870590cc201c6cf27262d81e26edb388dcb075da0866e68dd6f28e5db8d5dc"
+  },
+  "LTspice/01_Emitter_Feedback/LabV.asy": {
+    "size": 334,
+    "sha256": "f4f8a1be8dced5e219430127e5b0e6681664b210ef268991fc847d1072799fd9"
+  },
+  "LTspice/02_Schmitt_PWM/02a_Oscillator.asc": {
+    "size": 1400,
+    "sha256": "6f09e6190ddfe75567c743af0607a8dec70644a170d5257220880c728187a184"
+  },
+  "LTspice/02_Schmitt_PWM/02a_Oscillator.cir": {
+    "size": 304,
+    "sha256": "02fcd4dac78c72c5ab105e29cb1aa7930cdf21f0f3bf871a24f112f618d88d48"
+  },
+  "LTspice/02_Schmitt_PWM/02a_RV_sweep.cir": {
+    "size": 318,
+    "sha256": "af75ef6ce29d81d59f9679cd99050c08499cf32dd775c7b9a42ca07e031dd2d5"
+  },
+  "LTspice/02_Schmitt_PWM/02b_PWM.asc": {
+    "size": 1617,
+    "sha256": "e91f800379c8303affee0b29efc6a8e0b6aa8535046ee51589b0fb3ddf37234c"
+  },
+  "LTspice/02_Schmitt_PWM/02b_PWM.cir": {
+    "size": 344,
+    "sha256": "80ee3a5bf2bf949951e008d4ce4fbbb21e3957971d801722b82843309e1f59f9"
+  },
+  "LTspice/02_Schmitt_PWM/ADTL082.cir": {
+    "size": 3380,
+    "sha256": "aec24bedbd88aefc70f87344a279f22b29058a0c78007ca8698672db4ce2e2cd"
+  },
+  "LTspice/02_Schmitt_PWM/LABNPN.lib": {
+    "size": 193,
+    "sha256": "348c33f77db71fba02c85da729b2d78bd3ba140520ace29270863b3ef7066109"
+  },
+  "LTspice/02_Schmitt_PWM/LabC.asy": {
+    "size": 289,
+    "sha256": "524f1e464f8d1cd820995e39effcbfa8c7a8b003338f89bed5636fcde5452bc1"
+  },
+  "LTspice/02_Schmitt_PWM/LabCH.asy": {
+    "size": 294,
+    "sha256": "3e2da2111a90a8ab85f1f4d349232861542a808f5a3413931a627f7192ad58f1"
+  },
+  "LTspice/02_Schmitt_PWM/LabNPN.asy": {
+    "size": 475,
+    "sha256": "0c0f788ea8d02ee04fe405b290d600feba4b68e0660924108a75bff6faaa90dc"
+  },
+  "LTspice/02_Schmitt_PWM/LabOP.asy": {
+    "size": 612,
+    "sha256": "c7cc60467614ff3f8489143f7814d6dfb9bf555e64c369c3b4aa5f668bdeba36"
+  },
+  "LTspice/02_Schmitt_PWM/LabR.asy": {
+    "size": 387,
+    "sha256": "feec0fd613c6fc2e61dd491ea89f75fde3a0c2bffe943a36ba55cef738b40934"
+  },
+  "LTspice/02_Schmitt_PWM/LabRH.asy": {
+    "size": 393,
+    "sha256": "c4870590cc201c6cf27262d81e26edb388dcb075da0866e68dd6f28e5db8d5dc"
+  },
+  "LTspice/02_Schmitt_PWM/LabV.asy": {
+    "size": 334,
+    "sha256": "f4f8a1be8dced5e219430127e5b0e6681664b210ef268991fc847d1072799fd9"
+  },
+  "LTspice/03_TwoStage_Feedback/03_FB_OFF.asc": {
+    "size": 1895,
+    "sha256": "a6233f080c5e57e9bd14beeffe73599ba81bb4f806026129209656a284691a51"
+  },
+  "LTspice/03_TwoStage_Feedback/03_FB_OFF_AC.cir": {
+    "size": 475,
+    "sha256": "94e9fa0bc7370631f43a00aa6ff57e1674a5d169f1e8f21ace690ca00768ad11"
+  },
+  "LTspice/03_TwoStage_Feedback/03_FB_OFF_Rout.cir": {
+    "size": 340,
+    "sha256": "2e889a6c16d8b95d7b87769083e2892671d9abb94abd253b1fc928be61ea58d6"
+  },
+  "LTspice/03_TwoStage_Feedback/03_FB_OFF_bias.cir": {
+    "size": 244,
+    "sha256": "990ea3bd517bf74fb8f4193da951af5a35aaf7cb4da1c56b09e85b230dec1b1a"
+  },
+  "LTspice/03_TwoStage_Feedback/03_FB_OFF_transient.cir": {
+    "size": 344,
+    "sha256": "f4373c8019e636e672f6b1df24f2456866f2cf6848e3425219f1799a3558b322"
+  },
+  "LTspice/03_TwoStage_Feedback/03_FB_ON.asc": {
+    "size": 2072,
+    "sha256": "bba39e13da95418bcffd9b30758aedce5ac2684bdfdf5ca6b6038523c58082b9"
+  },
+  "LTspice/03_TwoStage_Feedback/03_FB_ON_AC.cir": {
+    "size": 490,
+    "sha256": "753c8bff8aa8e61ef96655edcf0329d079b7a875f89878b5f0906fbe1465392a"
+  },
+  "LTspice/03_TwoStage_Feedback/03_FB_ON_Rout.cir": {
+    "size": 355,
+    "sha256": "5a64c5f8538d3c0c496786f0c4fd2b336c27d12fa8245c46183bce29dd760ecf"
+  },
+  "LTspice/03_TwoStage_Feedback/03_FB_ON_bias.cir": {
+    "size": 259,
+    "sha256": "a1b304b35dedaef38866da41da2a4d74981cf83b91e6dbb7fe536f922152691b"
+  },
+  "LTspice/03_TwoStage_Feedback/03_FB_ON_transient.cir": {
+    "size": 359,
+    "sha256": "5c1218472d8321f7e8c29f9b7f6e698dd47cf4482ed3e10ed8985f83311b2430"
+  },
+  "LTspice/03_TwoStage_Feedback/LABNPN.lib": {
+    "size": 193,
+    "sha256": "348c33f77db71fba02c85da729b2d78bd3ba140520ace29270863b3ef7066109"
+  },
+  "LTspice/03_TwoStage_Feedback/LabC.asy": {
+    "size": 289,
+    "sha256": "524f1e464f8d1cd820995e39effcbfa8c7a8b003338f89bed5636fcde5452bc1"
+  },
+  "LTspice/03_TwoStage_Feedback/LabCH.asy": {
+    "size": 294,
+    "sha256": "3e2da2111a90a8ab85f1f4d349232861542a808f5a3413931a627f7192ad58f1"
+  },
+  "LTspice/03_TwoStage_Feedback/LabNPN.asy": {
+    "size": 475,
+    "sha256": "0c0f788ea8d02ee04fe405b290d600feba4b68e0660924108a75bff6faaa90dc"
+  },
+  "LTspice/03_TwoStage_Feedback/LabOP.asy": {
+    "size": 612,
+    "sha256": "c7cc60467614ff3f8489143f7814d6dfb9bf555e64c369c3b4aa5f668bdeba36"
+  },
+  "LTspice/03_TwoStage_Feedback/LabR.asy": {
+    "size": 387,
+    "sha256": "feec0fd613c6fc2e61dd491ea89f75fde3a0c2bffe943a36ba55cef738b40934"
+  },
+  "LTspice/03_TwoStage_Feedback/LabRH.asy": {
+    "size": 393,
+    "sha256": "c4870590cc201c6cf27262d81e26edb388dcb075da0866e68dd6f28e5db8d5dc"
+  },
+  "LTspice/03_TwoStage_Feedback/LabV.asy": {
+    "size": 334,
+    "sha256": "f4f8a1be8dced5e219430127e5b0e6681664b210ef268991fc847d1072799fd9"
+  },
+  "Lab5_Instructions.pdf": {
+    "size": 321360,
+    "sha256": "ec3595e5a6563017c9024301adfb09ed1d997d3b54ed21f3738d33f0100c644b"
+  },
+  "README_FA.md": {
+    "size": 6476,
+    "sha256": "d05e827871943fb99e62984f56372f74e56b1e446cc831998bfd8346069fb6f2"
+  },
+  "Report/Lab5_PreReport_Shamsaei.pdf": {
+    "size": 108227,
+    "sha256": "337f495ef713bbaa2e6ed7d3334f5f4d2de90300cc2fce67bb788196d434ed83"
+  },
+  "Report/Lab5_PreReport_Shamsaei.tex": {
+    "size": 43084,
+    "sha256": "87e780debf1b3408634c2ff043a76c401b03c539d1faafa28426c2b102a473a9"
+  },
+  "Report/build_report.bat": {
+    "size": 234,
+    "sha256": "4df27e766e1f752f5ff229c49a4500c7eccaf2c2f69a202038a56482623eef06"
+  },
+  "Report/build_report.sh": {
+    "size": 237,
+    "sha256": "fe134895f1e7ab3f61b00caa1e5e500eaa700f4cd056ebf90963886cb7206ad3"
+  },
+  "Report/figures/README.txt": {
+    "size": 153,
+    "sha256": "085d6e4e2e16e19094cb95892f621474c4723da7cd726bc780ba35a6631af07e"
+  },
+  "Report/figures/figure_manifest.csv": {
+    "size": 932,
+    "sha256": "3fc48b348bbba94bfe45a6944f0951ef69686e2add07ddc07c0eb582c4945ea9"
+  },
+  "Report/fonts/Arad-Bold.ttf": {
+    "size": 91408,
+    "sha256": "eb84ffa084bb3d85d549946d58ad6025c06e9c396e8bb197ed1720244e3105e5"
+  },
+  "Report/fonts/Arad-Regular.ttf": {
+    "size": 91660,
+    "sha256": "d6c256647d08fe766a46d48b7f41124aff28ad57a8a667add61f907a0dc23303"
+  },
+  "Report/fonts/OFL.txt": {
+    "size": 4414,
+    "sha256": "8f900563848c3c3ad84c99e996c9a54a174531762aa1ec819f68634de1a8b8b7"
+  },
+  "Results/01_transient.csv": {
+    "size": 380097,
+    "sha256": "b88230048b71070665bfee9a540648a22a2c16fd8b803457d055613abf1cb579"
+  },
+  "Results/01_transient.png": {
+    "size": 111667,
+    "sha256": "9f0763fec3c992a9fba878e37648981701fcd3369babc4a9144e9b052e5c2740"
+  },
+  "Results/02a_oscillator_summary.csv": {
+    "size": 639,
+    "sha256": "fafb73fd777b0df40c23add33670b1e9e90bb1f1c3d5734f9b62e0b9b7b4a6c9"
+  },
+  "Results/02a_waveform.csv": {
+    "size": 155012,
+    "sha256": "f7195e88b5d144a3bd569f58b82dd145cdf37236cffe2951c7f0a64d19f3e9d3"
+  },
+  "Results/02a_waveform.png": {
+    "size": 127745,
+    "sha256": "2a1a9cc6978f0b9ecd7bcd8e78294383b1db0813a307518fbd5339130a9a8575"
+  },
+  "Results/02b_PWM_duty_period.png": {
+    "size": 114788,
+    "sha256": "fb8187da7aa8cd411e41541033c859dd7c1483995924fa13a9a82106e198ecac"
+  },
+  "Results/02b_PWM_pulses.csv": {
+    "size": 89940,
+    "sha256": "794fbfc22fb6bccfdf299cfb78406672f2ce0853984e1c58cb4ddff87c26a529"
+  },
+  "Results/02b_PWM_summary.csv": {
+    "size": 398,
+    "sha256": "a2d2235b7ea320adb028852566c7e7cbfbeae209858a914f699dcdf19c981837"
+  },
+  "Results/02b_PWM_waveform.csv": {
+    "size": 1286630,
+    "sha256": "ce7075307bdf3ac759f0afb2d10e126095f2e3cbbe3662f1a0b7460c6acfc813"
+  },
+  "Results/03_AC_comparison.png": {
+    "size": 86398,
+    "sha256": "87663dde87585a74806c7599e55b4f10cd8bb3d049fc4f701bca3fe22b98feb8"
+  },
+  "Results/03_FB_OFF_AC.csv": {
+    "size": 391056,
+    "sha256": "b53d869bdce9c5360f9e1a22c231a7a3278b7edf0f534426ae750393db380971"
+  },
+  "Results/03_FB_OFF_Rout.csv": {
+    "size": 166853,
+    "sha256": "bb34f8892711c689bbd086cc4d5772294b5eda6ea1856fe468dc52b852e8b2a4"
+  },
+  "Results/03_FB_OFF_transient.csv": {
+    "size": 755096,
+    "sha256": "4dc4ce3f3d2632c227678add91e8db37ee28c480ce9f1b5442ee6e11ba82642c"
+  },
+  "Results/03_FB_ON_AC.csv": {
+    "size": 392495,
+    "sha256": "98dec62483b809d2bee575d4187ad9784320882e2e723a0a3b4954d2acd876e5"
+  },
+  "Results/03_FB_ON_Rout.csv": {
+    "size": 167317,
+    "sha256": "e0d2d630c85d62ca5584a1b9994b19c4344af163f8032332f73acc457b4274f0"
+  },
+  "Results/03_FB_ON_transient.csv": {
+    "size": 755096,
+    "sha256": "7d384ec67454b751a0116d42df1514c952be581560ae82a68e3e52515edcb19b"
+  },
+  "Results/03_metrics_summary.csv": {
+    "size": 349,
+    "sha256": "2faaf75cff03547e883b79e1410b77836f361eee2c5422109cb51f30d9abbee8"
+  },
+  "Results/simulation_summary.json": {
+    "size": 8255,
+    "sha256": "ee3c48cadfc02654e97c433981b653fcd0c1c78a696cdcd094eb4790d98c46d2"
+  },
+  "Verification/ngspice_run.log": {
+    "size": 16987,
+    "sha256": "43e95f4e10cbbe5dc10f029864b51e9b7945cf4a271e8d6be0000ecedaff6639"
+  },
+  "Verification/schematic_connectivity.json": {
+    "size": 796,
+    "sha256": "b37d6392393f203334404aea2b60af2f39f5fe44481c323338b0286ea9d8b879"
+  },
+  "Verification/spice_api.py": {
+    "size": 2759,
+    "sha256": "1083223021698240fa3be6ae643e56a68d1961a12bd17d8807c153d87d8c74d7"
+  },
+  "Verification/validate_schematics.py": {
+    "size": 4623,
+    "sha256": "e4d633642a5f8883ffe59c89a510d18fe3dd16bfce95235be0c719ea87bb59a8"
+  },
+  "Verification/verify_with_ngspice.py": {
+    "size": 11664,
+    "sha256": "a5a039bae46da1d154301d133315926c37f464c0acca2b16f54c2450eb88fc2e"
+  }
+}

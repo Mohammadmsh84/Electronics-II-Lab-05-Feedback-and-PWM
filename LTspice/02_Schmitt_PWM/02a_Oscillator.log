@@ -1,0 +1,134 @@
+LTspice 24.1.5 for Windows
+Circuit: 02a_Oscillator.net
+Start Time: Mon Nov 30 23:12:31 2026
+    --- Expanded Netlist ---
+.options plotwinsize=0
+
+VCC VCC 0 DC=12
+R3 VCAP VR R=1000
+RV1 VR VOUT R=1000.000001
+R2 VTH 0 R=100000
+VEE VEE 0 DC=-12
+C1 VCAP 0 CAPACITANCE=1e-08
+R1 VTH VOUT R=100000
+
+u1:I1 VCC u1:4 DC=0.0009321
+u1:J2 u1:6 u1:7 u1:4 u1:JX 
+u1:GB2 u1:7 VEE I=((1e-12*(v(u1:4)-v(u1:7)))+(1e-12*(v(u1:6)-v(u1:7))))+(1e-12*(v(vee)-v(u1:7)))
+u1:RN1 u1:80 u1:98 R=0.0171
+u1:R5 u1:9 u1:98 R=148000
+u1:R12 u1:17 u1:98 R=3183
+u1:RPS3 u1:72 u1:73 R=2000000
+u1:R15 u1:24 VEE R=500000
+u1:F2 0 u1:29 CONTROL=u1:V5 GAIN=1
+u1:EOS u1:60 VTH V=(0.002+(v(u1:17)-v(u1:24)))+(v(u1:73)-v(u1:24))
+u1:GB1 VCAP VEE I=((1e-12*(v(u1:4)-v(vcap)))+(1e-12*(v(u1:5)-v(vcap))))+(1e-12*(v(vee)-v(vcap)))
+u1:D3 u1:18 u1:25 u1:DX 
+u1:D4 u1:26 u1:18 u1:DX 
+u1:R3 u1:5 VEE R=6437
+u1:VN1 u1:80 u1:98 DC=0
+u1:EPSY u1:98 u1:72 V=0.3*(v(vcc)-v(vee))
+u1:RPS4 u1:73 u1:98 R=196
+u1:R13 u1:18 u1:98 R=1000
+u1:G5 u1:98 u1:18 u1:9 u1:24 GAIN=0.001
+u1:R14 u1:24 VCC R=500000
+u1:G8 u1:29 VCC VCC u1:18 GAIN=0.0125
+u1:V5 u1:29 u1:26 DC=0.675
+u1:R4 u1:6 VEE R=6437
+u1:EREFNEG u1:1000 0 u1:24 0 GAIN=-1
+u1:HN u1:81 u1:98 CONTROL=u1:VN1 GAIN=16
+u1:R11 u1:16 u1:17 R=1326000
+u1:C8 u1:16 u1:17 CAPACITANCE=1e-10
+u1:C9 u1:18 u1:98 CAPACITANCE=1.48e-11
+u1:D7 VEE u1:27 u1:DY 
+u1:D6 VCC u1:28 u1:DX 
+u1:V2 VCC u1:8 DC=0.7
+u1:V3 u1:10 u1:1000 DC=-10.2
+u1:E3 u1:16 u1:98 V=(0.002623*(v(vth)-v(u1:98)))+(0.002623*(v(vcap)-v(u1:98)))
+u1:F1 u1:29 0 CONTROL=u1:V4 GAIN=1
+u1:RN2 u1:81 u1:98 R=1
+u1:C3 u1:9 u1:98 CAPACITANCE=3.9e-08
+u1:D1 u1:9 u1:8 u1:DX 
+u1:D2 u1:10 u1:9 u1:DX 
+u1:R17 u1:29 VEE R=80
+u1:G6 u1:27 VEE u1:18 u1:29 GAIN=0.0125
+u1:G7 u1:28 VEE u1:29 u1:18 GAIN=0.0125
+u1:V4 u1:25 u1:29 DC=0.675
+u1:CIN VTH VCAP CAPACITANCE=5.5e-12
+u1:IOS VTH VCAP DC=1e-12
+u1:J1 u1:5 VCAP u1:4 u1:JX 
+u1:G1 u1:98 u1:9 u1:5 u1:6 GAIN=0.13
+u1:GSY VCC VEE I=0.0002+(1e-06*(v(vcc)-v(vee)))
+u1:R16 u1:29 VCC R=80
+u1:G9 VEE u1:29 u1:18 VEE GAIN=0.0125
+u1:D8 VEE u1:28 u1:DY 
+u1:CPS3 u1:72 u1:73 CAPACITANCE=3e-10
+u1:EN u1:7 u1:60 V=v(u1:81)-v(u1:98)
+u1:EREF u1:98 0 V=(0.5*(v(vcc)-v(0)))+(0.5*(v(vee)-v(0)))
+u1:CF u1:24 0 CAPACITANCE=1e-06
+u1:L1 u1:29 VOUT INDUCTANCE=1e-08
+u1:D5 VCC u1:27 u1:DX 
+.model u1:DY D(IS=1e-12 BV=50 RS=10 CJO=1e-12)
+.model u1:JX PJF(BETA=0.0014 VTO=-1 IS=2e-11 RD=0 RS=0 CGD=1e-12 CGS=1e-12)
+.model u1:DX D(IS=1e-12 RS=0 CJO=1e-12)
+
+* .ic
+.ic V(vcap)=0.01
+.end
+
+Options: plotwinsize=0
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+vernier = 0.5
+vernier = 0.25
+vernier = 0.125
+vernier = 0.0625
+Gmin = 1.02494
+vernier = 0.03125
+vernier = 0.015625
+vernier = 0.0078125
+Gmin = 1.01692
+vernier = 0.00390625
+vernier = 0.00195312
+Gmin = 1.0095
+vernier = 0.00260417
+vernier = 0.00130208
+Gmin = 1.00622
+vernier = 0.00173611
+vernier = 0.000868055
+vernier = 0.00115741
+vernier = 0.000578703
+Gmin = 1.0048
+vernier = 0.000771604
+vernier = 0.000578703
+Gmin = 1.00364
+vernier = 0.000434027
+vernier = 0.000578703
+vernier = 0.000434027
+Gmin = 0
+Gmin = 0
+Gmin stepping failed
+
+Starting source stepping with srcstepmethod=0
+Source Step = 3.0303%
+Source Step = 33.3333%
+Source Step = 63.6364%
+Source Step = 93.9394%
+Source stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.636 seconds.
+
+Files loaded:
+02a_Oscillator.net
+
+Measurement "lab_rise1" FAIL'ed
+Measurement "lab_rise2" FAIL'ed
+Measurement "lab_period" FAIL'ed
+Measurement "lab_freq" FAIL'ed

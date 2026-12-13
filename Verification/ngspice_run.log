@@ -1,0 +1,340 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-44.2 shared library
+stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
+stdout ******
+stdout Note: No compatibility mode selected!
+stdout Circuit: 01 | emitter feedback | dc operating point
+stdout Note: No compatibility mode selected!
+stdout Circuit: 01 | emitter feedback | dc operating point
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+stdout No. of Data Rows : 1
+stdout Note: No compatibility mode selected!
+stdout Circuit: 01 | emitter feedback | dc operating point
+stdout Doing analysis at TEMP = 50.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout No. of Data Rows : 1
+stdout Note: No compatibility mode selected!
+stdout Circuit: 01 | emitter feedback | dc operating point
+stdout Doing analysis at TEMP = 75.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout No. of Data Rows : 1
+stdout Note: No compatibility mode selected!
+stdout Circuit: 01 | emitter feedback | 10 mv, 1 khz
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout vcc                                          5
+stdout vin                                          0
+stdout vb                                     1.59911
+stdout vc                                     2.80496
+stdout ve                                    0.887007
+stdout vout                                         0
+stdout vin#branch                                   0
+stdout vcc#branch                        -0.000981072
+stdout No. of Data Rows : 5001
+stdout Note: No compatibility mode selected!
+stdout Circuit: 03 | fb_off | ac and rin
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout No. of Data Rows : 1
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout No. of Data Rows : 2201
+stdout Note: No compatibility mode selected!
+stdout Circuit: 03 | fb_off | ac current test; no dc bias change
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout No. of Data Rows : 2201
+stdout Note: No compatibility mode selected!
+stdout Circuit: 03 | fb_off | 100 uv peak at 1 khz
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout vcc                                          8
+stdout vin                                          0
+stdout vb1                                    3.75838
+stdout vc1                                    3.13867
+stdout ve1                                    3.03109
+stdout vb2                                   0.726275
+stdout vout                                  0.972489
+stdout vin#branch                                   0
+stdout vcc#branch                         -0.00302624
+ Reference value :  2.00003e-02
+stdout No. of Data Rows : 10001
+stdout Note: No compatibility mode selected!
+stdout Circuit: 03 | fb_on | ac and rin
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout No. of Data Rows : 1
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout No. of Data Rows : 2201
+stdout Note: No compatibility mode selected!
+stdout Circuit: 03 | fb_on | ac current test; no dc bias change
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout No. of Data Rows : 2201
+stdout Note: No compatibility mode selected!
+stdout Circuit: 03 | fb_on | 100 uv peak at 1 khz
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout vcc                                          8
+stdout vin                                          0
+stdout vb1                                    3.65175
+stdout vc1                                    3.03137
+stdout ve1                                    2.92388
+stdout vb2                                   0.726276
+stdout vout                                   1.35449
+stdout vin#branch                                   0
+stdout vcc#branch                         -0.00297854
+stdout No. of Data Rows : 10001
+stdout Note: No compatibility mode selected!
+stdout Circuit: 02a_oscillator | adtl082 | +/-12 v
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout vcc                                         12
+stdout vee                                        -12
+stdout xu1.5                                      -12
+stdout xu1.6                                 -6.00007
+stdout vth                                   -5.24315
+stdout vcap                                      0.01
+stdout xu1.4                                 -5.39085
+stdout xu1.60                                -5.24189
+stdout xu1.24                                       0
+stdout xu1.17                             -3.2871e-05
+stdout xu1.73                            -0.000705531
+stdout xu1.7                                 -5.24189
+stdout xu1.98                                       0
+stdout xu1.81                                       0
+stdout xu1.1000                                     0
+stdout xu1.80                                       0
+stdout xu1.9                                 -10.9082
+stdout xu1.8                                     11.3
+stdout xu1.10                                   -10.2
+stdout xu1.16                              -0.0137266
+stdout xu1.72                                    -7.2
+stdout xu1.18                                -10.9082
+stdout xu1.29                                -10.4863
+stdout vout                                  -10.4863
+stdout xu1.27                                 38.0959
+stdout xu1.28                                  11.421
+stdout xu1.25                                 -9.8113
+stdout xu1.26                                -11.1613
+stdout vr                                    -10.4863
+stdout b.xu1.bepsy#branch                -3.59965e-06
+stdout b.xu1.be3#branch                   1.03271e-08
+stdout b.xu1.beref#branch                    0.779917
+stdout b.xu1.ben#branch                  -3.31001e-11
+stdout b.xu1.beos#branch                 -3.31001e-11
+stdout v.xu1.v5#branch                   -1.25162e-12
+stdout v.xu1.v4#branch                   -2.09693e-12
+stdout h.xu1.hn#branch                              0
+stdout v.xu1.vn1#branch                             0
+stdout l.xu1.l1#branch                     -0.0105487
+stdout e.xu1.erefneg#branch                 -0.779917
+stdout v.xu1.v3#branch                      -0.779917
+stdout v.xu1.v2#branch                    2.32082e-11
+stdout vee#branch                           0.0117288
+stdout vcc#branch                          -0.0011801
+ Reference value :  1.50001e-02
+ Reference value :  1.75048e-02
+stdout No. of Data Rows : 25917
+stdout Note: No compatibility mode selected!
+stdout Circuit: 02a_oscillator | adtl082 | +/-12 v
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout vcc                                         12
+stdout vee                                        -12
+stdout xu1.5                                      -12
+stdout xu1.6                                 -6.00007
+stdout vth                                   -5.31129
+stdout vcap                                      0.01
+stdout xu1.4                                 -5.43719
+stdout xu1.60                                -5.31003
+stdout xu1.24                                       0
+stdout xu1.17                            -3.32991e-05
+stdout xu1.73                            -0.000705531
+stdout xu1.7                                 -5.31003
+stdout xu1.98                                       0
+stdout xu1.81                                       0
+stdout xu1.1000                                     0
+stdout xu1.80                                       0
+stdout xu1.9                                 -10.9082
+stdout xu1.8                                     11.3
+stdout xu1.10                                   -10.2
+stdout xu1.16                              -0.0139053
+stdout xu1.72                                    -7.2
+stdout xu1.18                                -10.9082
+stdout xu1.29                                -10.6226
+stdout vout                                  -10.6226
+stdout xu1.27                                 38.0686
+stdout xu1.28                                 11.4311
+stdout xu1.25                                -9.94758
+stdout xu1.26                                -11.2976
+stdout vr                                    -7.07839
+stdout b.xu1.bepsy#branch                -3.59965e-06
+stdout b.xu1.be3#branch                   1.04615e-08
+stdout b.xu1.beref#branch                    0.779917
+stdout b.xu1.ben#branch                  -3.30823e-11
+stdout b.xu1.beos#branch                 -3.30823e-11
+stdout v.xu1.v5#branch                   -1.38895e-12
+stdout v.xu1.v4#branch                   -1.96063e-12
+stdout h.xu1.hn#branch                              0
+stdout v.xu1.vn1#branch                             0
+stdout l.xu1.l1#branch                     -0.0071415
+stdout e.xu1.erefneg#branch                 -0.779917
+stdout v.xu1.v3#branch                      -0.779917
+stdout v.xu1.v2#branch                    2.32082e-11
+stdout vee#branch                           0.0083216
+stdout vcc#branch                          -0.0011801
+ Reference value :  1.50001e-02
+ Reference value :  1.80617e-02
+stdout No. of Data Rows : 25608
+stdout Note: No compatibility mode selected!
+stdout Circuit: 02a_oscillator | adtl082 | +/-12 v
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout vcc                                         12
+stdout vee                                        -12
+stdout xu1.5                                      -12
+stdout xu1.6                                 -6.00007
+stdout vth                                   -5.34603
+stdout vcap                                      0.01
+stdout xu1.4                                 -5.45899
+stdout xu1.60                                -5.34477
+stdout xu1.24                                       0
+stdout xu1.17                            -3.35173e-05
+stdout xu1.73                            -0.000705531
+stdout xu1.7                                 -5.34477
+stdout xu1.98                                       0
+stdout xu1.81                                       0
+stdout xu1.1000                                     0
+stdout xu1.80                                       0
+stdout xu1.9                                 -10.9082
+stdout xu1.8                                     11.3
+stdout xu1.10                                   -10.2
+stdout xu1.16                              -0.0139964
+stdout xu1.72                                    -7.2
+stdout xu1.18                                -10.9082
+stdout xu1.29                                -10.6921
+stdout vout                                  -10.6921
+stdout xu1.27                                 38.0528
+stdout xu1.28                                 11.4383
+stdout xu1.25                                -10.0171
+stdout xu1.26                                -11.3671
+stdout vr                                    -5.34103
+stdout b.xu1.bepsy#branch                -3.59965e-06
+stdout b.xu1.be3#branch                   1.05301e-08
+stdout b.xu1.beref#branch                    0.779917
+stdout b.xu1.ben#branch                  -3.30309e-11
+stdout b.xu1.beos#branch                 -3.30309e-11
+stdout v.xu1.v5#branch                   -1.45858e-12
+stdout v.xu1.v4#branch                   -1.89115e-12
+stdout h.xu1.hn#branch                              0
+stdout v.xu1.vn1#branch                             0
+stdout l.xu1.l1#branch                    -0.00540449
+stdout e.xu1.erefneg#branch                 -0.779917
+stdout v.xu1.v3#branch                      -0.779917
+stdout v.xu1.v2#branch                    2.32082e-11
+stdout vee#branch                          0.00658459
+stdout vcc#branch                          -0.0011801
+ Reference value :  1.50001e-02
+ Reference value :  1.80632e-02
+stdout No. of Data Rows : 25442
+stdout Note: No compatibility mode selected!
+stdout Circuit: 02b_pwm | adtl082 | +/-12 v
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout vcc                                         12
+stdout vee                                        -12
+stdout xu1.5                                      -12
+stdout xu1.6                                 -6.00007
+stdout vth                                   -5.34603
+stdout vcap                                      0.01
+stdout xu1.4                                 -5.45899
+stdout xu1.60                                -5.34477
+stdout xu1.24                                       0
+stdout xu1.17                            -3.35173e-05
+stdout xu1.73                            -0.000705531
+stdout xu1.7                                 -5.34477
+stdout xu1.98                                       0
+stdout xu1.81                                       0
+stdout xu1.1000                                     0
+stdout xu1.80                                       0
+stdout xu1.9                                 -10.9082
+stdout xu1.8                                     11.3
+stdout xu1.10                                   -10.2
+stdout xu1.16                              -0.0139964
+stdout xu1.72                                    -7.2
+stdout xu1.18                                -10.9082
+stdout xu1.29                                -10.6921
+stdout vout                                  -10.6921
+stdout xu1.27                                 38.0528
+stdout xu1.28                                 11.4383
+stdout xu1.25                                -10.0171
+stdout xu1.26                                -11.3671
+stdout vr                                    -5.34103
+stdout vin                                          0
+stdout b.xu1.bepsy#branch                -3.59965e-06
+stdout b.xu1.be3#branch                   1.05301e-08
+stdout b.xu1.beref#branch                    0.779917
+stdout b.xu1.ben#branch                  -3.30309e-11
+stdout b.xu1.beos#branch                 -3.30309e-11
+stdout v.xu1.v5#branch                   -1.45858e-12
+stdout v.xu1.v4#branch                   -1.89115e-12
+stdout h.xu1.hn#branch                              0
+stdout v.xu1.vn1#branch                             0
+stdout l.xu1.l1#branch                    -0.00540449
+stdout e.xu1.erefneg#branch                 -0.779917
+stdout vsig#branch                              2e-06
+stdout v.xu1.v3#branch                      -0.779917
+stdout v.xu1.v2#branch                    2.32082e-11
+stdout vee#branch                          0.00658459
+stdout vcc#branch                          -0.0011801
+ Reference value :  5.00000e-01
+ Reference value :  5.03149e-01
+ Reference value :  5.06195e-01
+ Reference value :  5.09280e-01
+ Reference value :  5.12342e-01
+ Reference value :  5.15436e-01
+ Reference value :  5.18320e-01
+ Reference value :  5.21123e-01
+ Reference value :  5.24155e-01
+ Reference value :  5.27221e-01
+ Reference value :  5.30251e-01
+ Reference value :  5.33330e-01
+ Reference value :  5.36468e-01
+ Reference value :  5.39579e-01
+ Reference value :  5.42625e-01
+ Reference value :  5.45828e-01
+ Reference value :  5.49032e-01
+stdout No. of Data Rows : 253567

@@ -1,0 +1,13 @@
+image_filename,source_file,required_contents
+01_bias.png,01_Emitter_Feedback.asc,"VB, VE, VC, Q1 currents"
+01_temperature.png,01_temperature.cir,"Operating point at 27, 50, 75 C"
+02a_oscillator.png,02a_Oscillator.asc,"V(VOUT), V(VCAP), V(VTH)"
+02a_RV_sweep.png,02a_RV_sweep.cir,"V(VOUT), all three steps"
+02b_PWM_full.png,02b_PWM.asc,"V(VIN), V(VOUT), 540 to 550 ms"
+02b_PWM_cursors.png,02b_PWM.asc,"ton and T near 542.5, 545, 547.5 ms"
+02b_PWM_duty_period.png,02b_PWM_pulses.csv,duty and period in separate plots
+03_bias_compare.png,03_FB_ON_bias.cir + 03_FB_OFF_bias.cir,"VB1, VE1, VC1, VB2, VOUT, Q1/Q2 currents"
+03_AC_gain_phase.png,03_FB_ON.asc + 03_FB_OFF.asc,dB(V(VOUT)/V(VIN)) and phase
+03_low_frequency.png,03_FB_ON.asc + 03_FB_OFF.asc,Low-frequency 3 dB crossings
+03_Rin_Rout.png,03_*_AC.cir + 03_*_Rout.cir,Input and output impedances at 1 kHz
+03_transient.png,03_*_transient.cir,VIN and output AC component

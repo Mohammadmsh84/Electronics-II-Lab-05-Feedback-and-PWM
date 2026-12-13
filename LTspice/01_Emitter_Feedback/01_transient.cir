@@ -1,0 +1,16 @@
+01 | emitter feedback | 10 mV, 1 kHz
+VCC VCC 0 5
+VIN VIN 0 SINE(0 10m 1k) AC 1
+C1 VIN VB 10u
+R4 VCC VB 33k
+R3 VB 0 17k
+R2 VCC VC 2.5k
+Q1 VC VB VE LABNPN
+R1 VE 0 1k
+C2 VC VOUT 10u
+Rbleed VOUT 0 1G
+.include LABNPN.lib
+.tran 0 10m 5m 1u
+.options plotwinsize=0
+.save V(VIN) V(VOUT) V(VB) V(VE) V(VC)
+.end

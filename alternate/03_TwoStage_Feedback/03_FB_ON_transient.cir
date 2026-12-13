@@ -1,0 +1,18 @@
+03 | FB_ON | 100 uV peak at 1 kHz
+VCC VCC 0 8
+VIN VIN 0 SINE(0 100u 1k) AC 1
+C2 VIN VB1 10u
+R5 VCC VB1 100k
+R3 VCC VC1 3.3k
+Q1 VC1 VB1 VE1 LABNPN
+R4 VE1 0 2k
+C1 VC1 VB2 10u
+R1 VCC VB2 470k
+R2 VCC VOUT 4.7k
+Q2 VOUT VB2 0 LABNPN
+R6 VE1 VOUT 18k
+.include LABNPN.lib
+.tran 0 30m 20m 1u
+.options plotwinsize=0
+.save V(VIN) V(VOUT) V(VB1) V(VE1) V(VC1) V(VB2)
+.end
